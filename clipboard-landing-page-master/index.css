@@ -1,0 +1,394 @@
+body {
+
+    margin: 0;
+    padding: 0;
+
+}
+
+.container {
+    max-width: 375px;
+    margin: 0 auto;
+}
+
+.bg-img {
+    background-image: url("images/bg-header-mobile.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 300px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.top-logo {
+    width: 160px;
+    height: 160px;
+}
+
+.top-img {
+    width: 350px;
+}
+
+.bottom-img {
+    width: 350px;
+}
+
+h2 {
+    font-size: 35px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+p {
+    font-size: 22px;
+    line-height: 1.4;
+    text-align: center;
+    color: hsl(201, 11%, 66%)
+}
+
+.top-btns {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-top: 60px;
+}
+
+.btn-1 {
+    background-color: rgb(76, 150, 126);
+    color: aliceblue;
+    border-radius: 35px;
+    font-size: 20px;
+    height: 60px;
+    width: 300px;
+    border: none;
+    box-shadow: 2px 4px 4px rgba(0, 255, 115, 0.219),
+        inset -4px -4px 8px rgb(2, 82, 43),
+        0 6px 12px rgba(0, 0, 0, 0.056);
+
+}
+
+.btn-2 {
+    background-color: rgb(69, 23, 250);
+    color: aliceblue;
+    border-radius: 35px;
+    font-size: 20px;
+    height: 60px;
+    width: 300px;
+    border: none;
+    box-shadow: 0 5px 8px rgba(5, 1, 41, 0.293),
+        inset -4px -4px 8px rgba(43, 2, 90, 0.826),
+        0 6px 12px rgba(0, 0, 0, 0.1);
+
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+
+.top-img {
+    padding-top: 10px;
+}
+
+.bottom-img {
+    padding-top: 60px;
+}
+
+.mid-sec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding-top: 40px;
+}
+
+.bottom-btns {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding-top: 100px;
+    padding-bottom: 200px;
+}
+
+.icons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+
+}
+
+.footer {
+    background-color: hsla(220, 10%, 94%, 0.749);
+    text-align: center;
+    padding-top: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+#ft-para {
+    color: hsl(210, 10%, 33%);
+}
+
+.bottom-logo {
+    width: 80px;
+
+}
+
+
+.flex-icons {
+    display: flex;
+    gap: 50px;
+    padding-bottom: 50px;
+
+}
+
+
+.flex-social {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-bottom: 70px;
+
+}
+
+@media (min-width: 1440px) {
+
+    .bg-img {
+        background-image: url("images/bg-header-desktop.png");
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .top-logo {
+        width: 90px;
+        height: 90px;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .top-btns>.btn-1 {
+        width: 190px;
+        height: 40px;
+        font-size: 15px;
+    }
+
+    .top-btns>.btn-2 {
+        width: 190px;
+        height: 40px;
+        font-size: 15px;
+    }
+
+    .heading {
+        font-size: 40px;
+    }
+
+    .top-sec>h2 {
+        margin-top: 0px;
+        padding-bottom: 10px;
+    }
+
+    .top-sec>p {
+        text-align: center;
+        margin: auto;
+        width: 500px;
+    }
+
+    .mid-sec {
+        padding-top: 50px;
+    }
+
+    .mid-sec>p {
+        text-align: center;
+        margin: auto;
+        width: 500px;
+    }
+
+    .bottom-sec {
+        margin: auto;
+    }
+
+
+    div .top-btns {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding-bottom: 70px;
+
+    }
+
+    .top-img {
+        width: 500px;
+        height: 350px;
+    }
+
+    .bottom-img {
+        margin: auto;
+        width: 600px;
+    }
+
+    .snippets>p {
+        text-align: center;
+        margin: auto;
+        width: 510px;
+        padding-bottom: 50px;
+    }
+
+    .flex-container {
+        display: flex;
+        flex-direction: row;
+        gap: 80px;
+        margin: auto;
+
+    }
+
+    .section>img {
+        width: 40px;
+        text-align: center;
+        margin: auto;
+    }
+
+    .section>p {
+        text-align: center;
+    }
+
+
+    .flex-secs {
+        display: flex;
+        gap: 40px;
+        margin: auto;
+    }
+
+
+    h2 {
+        font-size: 20px;
+        padding-top: 0px;
+        padding-bottom: 0px;
+        margin-bottom: 0px;
+    }
+
+    p {
+        font-size: 15px;
+        padding-top: 0px;
+
+    }
+
+    .flex-con-div>h2,
+    p {
+        width: 300px;
+        text-align: left;
+    }
+
+    .icons {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding-top: 90px;
+        padding-bottom: 90px;
+
+    }
+
+    .last-para>p {
+        text-align: center;
+        margin: auto;
+        width: 500px;
+    }
+
+    .bottom-btns {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding-top: 40px;
+        padding-bottom: 85px;
+        gap: 20px;
+    }
+
+    .bottom-btns>.btn-1 {
+        width: 190px;
+        height: 40px;
+        font-size: 15px;
+    }
+
+    .bottom-btns>.btn-2 {
+        width: 190px;
+        height: 40px;
+        font-size: 15px;
+    }
+
+    .footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        align-items: center;
+        padding-bottom: 10px;
+        /* gap: 100px; */
+    }
+
+    .ft-links {
+        display: flex;
+        flex-wrap: wrap;
+        width: 600px;
+
+    }
+
+    .ft-links>.ft-para-1 {
+        order: 1;
+    }
+
+    .ft-links>.ft-para-2 {
+        order: 4;
+    }
+
+    .ft-links>.ft-para-3 {
+        order: 2;
+    }
+
+    .ft-links>.ft-para-4 {
+        order: 5;
+    }
+      .ft-links>.ft-para-5{
+        order: 3;
+    }
+
+    #ft-para {
+        width: 200px;
+    }
+
+    .flex-social {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        width: 50px;
+    }
+
+    .bottom-logo {
+        width: 60px;
+    }
+
+}
